@@ -19,7 +19,7 @@ M||The Rajamannar Committee on Centre-state relations (1969) was set up by the g
 M|I|In which year did Goa become a full state of India?|गोवा भारत का पूर्ण राज्य कब बना?|1987;1961;1975;2000|A
 M|I|The state of Gujarat was formed in 1960 by dividing|1960 में गुजरात राज्य किसे विभाजित कर बनाया गया?|Bombay~बंबई;Madras~मद्रास;Rajasthan~राजस्थान;Central India~मध्य भारत|A
 M||Who was the chairman of the first Finance Commission of India?|भारत के पहले वित्त आयोग के अध्यक्ष कौन थे?|K. C. Neogy~के. सी. नियोगी;C. Rangarajan~सी. रंगराजन;N. K. Singh~एन. के. सिंह;K. Santhanam~के. संथानम|A
-M||How many districts did Bihar have in 2025?|2025 में बिहार में कितने ज़िले थे?|38;40;35;28|A
+M||A state's power to borrow within India on the security of its Consolidated Fund is given in Article|अपनी संचित निधि की ज़मानत पर भारत के भीतर उधार लेने की राज्य की शक्ति किस अनुच्छेद में है?|293~293;246~246;360~360;123~123|A
 M||Which Article deals with disputes about the water of inter-state rivers?|अंतर-राज्यीय नदियों के जल विवाद किस अनुच्छेद से संबंधित हैं?|262;280;312;356|A
 M||Who was the first Vice-Chairman of NITI Aayog?|नीति आयोग के पहले उपाध्यक्ष कौन थे?|Arvind Panagariya~अरविंद पनगढ़िया;Rajiv Kumar~राजीव कुमार;Amitabh Kant~अमिताभ कांत;Montek Singh Ahluwalia~मोंटेक सिंह अहलूवालिया|A
 M||The Centre gives grants-in-aid to needy states under Article|केंद्र ज़रूरतमंद राज्यों को सहायता अनुदान किस अनुच्छेद के तहत देता है?|275~275;370~370;155~155;226~226|A

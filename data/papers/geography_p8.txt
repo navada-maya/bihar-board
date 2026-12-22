@@ -51,7 +51,7 @@ M|I|The scheme Beti Bachao Beti Padhao was launched in|'बेटी बचा�
 M||Under which Act were many Indian workers taken to the colonies on contract?|किस अधिनियम के अंतर्गत बहुत-से भारतीय श्रमिक अनुबंध पर उपनिवेशों में ले जाए गए?|Girmit Act (Indian Emigration Act)~गिरमिट अधिनियम (भारतीय उत्प्रवास अधिनियम);Rowlatt Act~रॉलेट अधिनियम;Vernacular Press Act~वर्नाक्यूलर प्रेस अधिनियम;Regulating Act~रेग्युलेटिंग अधिनियम|A
 #C|12
 M|I|How many urban agglomerations of India had more than ten lakh people in Census 2011?|जनगणना 2011 में भारत के कितने नगरीय संकुलों की जनसंख्या दस लाख से अधिक थी?|53;35;100;23|A
-M|I|The Smart Cities Mission was launched in India in|भारत में स्मार्ट सिटी मिशन कब शुरू हुआ?|2015;1991;2005;2020|A
+M|I|The HRIDAY scheme of the Government of India is meant for the development of|भारत सरकार की हृदय (HRIDAY) योजना किसके विकास के लिए है?|heritage cities~धरोहर (विरासत) नगरों;port towns~पत्तन नगरों;mining towns~खनन नगरों;hill stations~पर्वतीय नगरों|A
 M||Mughalsarai (Pandit Deen Dayal Upadhyaya Nagar) grew mainly as a|मुग़लसराय (पंडित दीनदयाल उपाध्याय नगर) मुख्यतः किस रूप में विकसित हुआ?|Railway town~रेलवे नगर;Port town~पत्तन नगर;Mining town~खनन नगर;Hill station~पर्वतीय नगर|A
 #C|13
 M|I|Aus, aman and boro are names of three crops of|औस, अमन और बोरो किसकी तीन फसलों के नाम हैं?|Rice~चावल;Wheat~गेहूँ;Cotton~कपास;Maize~मक्का|A

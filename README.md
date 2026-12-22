@@ -6,7 +6,7 @@ Question banks and practice papers for Bihar Board (BSEB) Class 12 Arts, in Hind
 - **Each subject:** 300 MCQs and 100 short and long answer questions, by chapter, with answers
 - **Papers:** full-length subject papers in the board's pattern, plus 12 mixed practice papers
 - **Site:** `index.html` is the whole site in one file
-- **Android app:** `apk/Arts12Prep-0.2.apk`
+- **Android app:** `apk/Arts12Prep-1.0.apk`
 
 Questions marked "BSEB 20xx" follow topics seen in real past papers. The rest are likely questions.
 

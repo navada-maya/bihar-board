@@ -46,7 +46,7 @@ M||Sant Tukaram composed his abhangs (devotional songs) in|संत तुक�
 M||Shaikh Ahmad Sirhindi belonged to which Sufi silsila?|शेख़ अहमद सरहिंदी किस सूफी सिलसिले से जुड़े थे?|Naqshbandi~नक्शबंदी;Chishti~चिश्ती;Suhrawardi~सुहरावर्दी;Qadiri~क़ादिरी|A
 M||Lal Ded (Lalla), the woman mystic poet, belonged to|स्त्री रहस्यवादी कवयित्री लल्लेश्वरी (लल्ला) कहाँ की थीं?|Kashmir~कश्मीर;Bengal~बंगाल;Gujarat~गुजरात;Assam~असम|A
 M||The saint Dadu Dayal of Rajasthan founded the|राजस्थान के संत दादू दयाल ने किसकी स्थापना की?|Dadu Panth~दादू पंथ;Khalsa Panth~खालसा पंथ;Brahmo Samaj~ब्रह्म समाज;Satnami sect~सतनामी संप्रदाय|A
-M|I|Khwaja Muinuddin Chishti of Ajmer is popularly called|अजमेर के ख़्वाजा मुईनुद्दीन चिश्ती को लोकप्रिय रूप से क्या कहा जाता है?|Gharib Nawaz~ग़रीब नवाज़;Mahbub-i-Ilahi~महबूब-ए-इलाही;Ganj-i-Shakar~गंज-ए-शकर;Data Ganj Bakhsh~दाता गंज बख़्श|A
+M|I|The Chishti saint Khwaja Bandanawaz Gesudaraz settled in the Deccan and is buried at|चिश्ती संत ख़्वाजा बंदानवाज़ गेसूदराज़ दक्कन में बसे और उनकी दरगाह कहाँ है?|Gulbarga~गुलबर्गा;Ajmer~अजमेर;Delhi~दिल्ली;Fatehpur Sikri~फ़तेहपुर सीकरी|A
 #C|7
 M||Fernao Nuniz, who wrote about Vijayanagara, was a Portuguese|विजयनगर के बारे में लिखने वाला फर्नाओ नूनिज़ एक पुर्तगाली क्या था?|Horse trader~घोड़ों का व्यापारी;Priest~पादरी;Governor of Goa~गोवा का गवर्नर;Painter~चित्रकार|A
 M||Who succeeded Krishnadeva Raya on the throne of Vijayanagara?|कृष्णदेव राय के बाद विजयनगर की गद्दी पर कौन बैठा?|Achyuta Deva Raya~अच्युत देव राय;Rama Raya~राम राय;Harihara~हरिहर;Sadashiva Raya~सदाशिव राय|A
@@ -56,7 +56,7 @@ M||Which Telugu poet at Krishnadeva Raya's court is called Andhra Kavita Pitamah
 M||Which traveller wrote that the city of Vijayanagara was as large as Rome?|किस यात्री ने लिखा कि विजयनगर नगर रोम जितना बड़ा था?|Domingo Paes~डोमिंगो पाएस;Ibn Battuta~इब्न बतूता;Al-Biruni~अल-बिरूनी;Bernier~बर्नियर|A
 M||The structure at Hampi called the Queen's Bath is in which part of the city?|हम्पी की 'रानी का स्नानागार' कही जाने वाली इमारत नगर के किस भाग में है?|The royal centre~राजकीय केंद्र;The sacred centre~धार्मिक केंद्र;Outside the city walls~नगर की दीवारों के बाहर;On an island in the river~नदी के एक द्वीप पर|A
 #C|8
-M|I|Under Akbar, the share of the produce taken by the state as land revenue was about|अकबर के समय राज्य भू-राजस्व के रूप में उपज का लगभग कितना भाग लेता था?|One-third~एक-तिहाई;One-tenth~दसवाँ भाग;Half~आधा;Three-fourths~तीन-चौथाई|A
+M|I|Under Akbar, the revenue officers each made responsible for collecting one crore dams were called|अकबर के समय एक-एक करोड़ दाम राजस्व वसूलने के लिए नियुक्त अधिकारी क्या कहलाते थे?|Karoris~करोड़ी;Patwaris~पटवारी;Muqaddams~मुक़द्दम;Qanungos~क़ानूनगो|A
 M||The measuring yard introduced by Akbar for land was called|भूमि नापने के लिए अकबर द्वारा चलाया गया गज़ क्या कहलाता था?|Ilahi gaz~इलाही गज़;Sikandari gaz~सिकंदरी गज़;Jarib~जरीब;Bigha~बीघा|A
 M||A Mughal mansabdar who was paid his salary in cash was called|नकद वेतन पाने वाला मुगल मनसबदार क्या कहलाता था?|Naqdi~नक़दी;Jagirdar~जागीरदार;Zamindar~ज़मींदार;Muqaddam~मुक़द्दम|A
 M||The territory whose revenue was assigned to a mansabdar in place of salary was called a|वेतन के बदले मनसबदार को जिस क्षेत्र का राजस्व सौंपा जाता था, वह क्या कहलाता था?|Jagir~जागीर;Khalisa~खालिसा;Suba~सूबा;Mahal~महल|A
@@ -80,7 +80,7 @@ M||Which Collector of Bhagalpur tried to win over the Paharia chiefs with allowa
 M||Which revenue system was introduced in the Bombay Deccan in the 1820s?|1820 के दशक में बंबई दक्कन में कौन-सी राजस्व व्यवस्था लागू की गई?|Ryotwari~रैयतवाड़ी;Permanent Settlement~स्थायी बंदोबस्त;Mahalwari~महालवाड़ी;Iqta~इक्ता|A
 M||Under the Company, the chief revenue officer of a district was the|कंपनी के शासन में ज़िले का मुख्य राजस्व अधिकारी कौन होता था?|Collector~कलेक्टर;Amla~अमला;Patwari~पटवारी;Jotedar~जोतदार|A
 #C|11
-M||Begum Hazrat Mahal was the wife of|बेगम हज़रत महल किसकी पत्नी थीं?|Wajid Ali Shah~वाजिद अली शाह;Bahadur Shah Zafar~बहादुर शाह ज़फ़र;Nana Sahib~नाना साहब;Kunwar Singh~कुंवर सिंह|A
+M||After the annexation of Awadh in 1856, Nawab Wajid Ali Shah was sent to live in exile at|1856 में अवध के विलय के बाद नवाब वाजिद अली शाह को निर्वासित करके कहाँ भेजा गया?|Calcutta~कलकत्ता;Rangoon~रंगून;Delhi~दिल्ली;Banaras~बनारस|A
 M||Which British general at Kanpur surrendered to Nana Sahib's forces in June 1857?|जून 1857 में कानपुर में किस ब्रिटिश जनरल ने नाना साहब की सेना के आगे आत्मसमर्पण किया?|General Hugh Wheeler~जनरल ह्यू व्हीलर;Sir Colin Campbell~सर कॉलिन कैंपबेल;Sir Henry Havelock~सर हेनरी हैवलॉक;Lord Canning~लॉर्ड कैनिंग|A
 M||Nana Sahib proclaimed himself Peshwa in 1857 at|1857 में नाना साहब ने स्वयं को कहाँ पेशवा घोषित किया?|Bithur~बिठूर;Jhansi~झाँसी;Gwalior~ग्वालियर;Delhi~दिल्ली|A
 M||Jagdishpur, the estate of Kunwar Singh, is in which present-day district of Bihar?|कुंवर सिंह की जागीर जगदीशपुर बिहार के किस वर्तमान ज़िले में है?|Bhojpur~भोजपुर;Gaya~गया;Muzaffarpur~मुज़फ़्फ़रपुर;Bhagalpur~भागलपुर|A

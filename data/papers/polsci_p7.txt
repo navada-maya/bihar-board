@@ -103,7 +103,7 @@ M||The Armed Forces (Special Powers) Act was first passed in|सशस्त्�
 M||The Bodo Peace Accord, which created the Bodoland Territorial Region, was signed in|बोडोलैंड प्रादेशिक क्षेत्र बनाने वाला बोडो शांति समझौता किस वर्ष हुआ?|2020~2020;2003~2003;1993~1993;2014~2014|A
 M||L. K. Advani's Rath Yatra of 1990 was stopped and he was arrested in which state?|1990 में लालकृष्ण आडवाणी की रथ यात्रा किस राज्य में रोकी गई और उन्हें गिरफ़्तार किया गया?|Bihar~बिहार;Uttar Pradesh~उत्तर प्रदेश;Gujarat~गुजरात;Madhya Pradesh~मध्य प्रदेश|A
 #C|14
-M|P25|How many main organs does the United Nations have?|संयुक्त राष्ट्र के कितने मुख्य अंग हैं?|Six~छह;Five~पाँच;Seven~सात;Four~चार|A
+M|I|The Charter of the United Nations was signed in June 1945 at|संयुक्त राष्ट्र चार्टर पर जून 1945 में कहाँ हस्ताक्षर हुए?|San Francisco~सैन फ़्रांसिस्को;New York~न्यूयॉर्क;Geneva~जिनेवा;London~लंदन|A
 M||The Paris Agreement on climate change was adopted in|जलवायु परिवर्तन पर पेरिस समझौता किस वर्ष अपनाया गया?|2015~2015;1997~1997;2009~2009;1992~1992|A
 M||Which country joined NATO in 2024 as its 32nd member?|2024 में कौन-सा देश नाटो का 32वाँ सदस्य बना?|Sweden~स्वीडन;Finland~फ़िनलैंड;Ukraine~यूक्रेन;Austria~ऑस्ट्रिया|A
 M||Where is the headquarters of the World Bank?|विश्व बैंक का मुख्यालय कहाँ है?|Washington, D.C.~वाशिंगटन डी.सी.;New York~न्यूयॉर्क;Geneva~जिनेवा;Paris~पेरिस|A

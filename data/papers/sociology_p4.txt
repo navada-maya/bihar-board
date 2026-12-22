@@ -74,7 +74,7 @@ M|I|Sree Narayana Guru led a social reform movement among the Ezhavas of|श्�
 M|I|The book "Modern Indian Culture" was written by|"मॉडर्न इंडियन कल्चर" पुस्तक किसने लिखी?|D. P. Mukerji~डी. पी. मुखर्जी;M. N. Srinivas~एम. एन. श्रीनिवास;Yogendra Singh~योगेंद्र सिंह;G. S. Ghurye~जी. एस. घुरिये|A
 M|I|The Young Bengal Movement was started by|यंग बंगाल आंदोलन किसने शुरू किया?|Henry Louis Vivian Derozio~हेनरी लुई विवियन डिरोज़ियो;Ishwar Chandra Vidyasagar~ईश्वरचंद्र विद्यासागर;Raja Ram Mohan Roy~राजा राममोहन राय;Rabindranath Tagore~रवींद्रनाथ टैगोर|A
 #C|10
-M|I|Under the Bihar Panchayat Raj Act, 2006, the minimum age to contest a panchayat election is|बिहार पंचायत राज अधिनियम, 2006 के तहत पंचायत चुनाव लड़ने की न्यूनतम आयु है|21 years~21 वर्ष;18 years~18 वर्ष;25 years~25 वर्ष;30 years~30 वर्ष|A
+M|I|In Bihar, as in all states under Article 243F of the Constitution, the minimum age to contest a panchayat election is|संविधान के अनुच्छेद 243F के अनुसार, अन्य सभी राज्यों की तरह बिहार में भी पंचायत चुनाव लड़ने की न्यूनतम आयु है|21 years~21 वर्ष;18 years~18 वर्ष;25 years~25 वर्ष;30 years~30 वर्ष|A
 M|I|"Operation Barga", which recorded the rights of sharecroppers, was carried out in|बटाईदारों के अधिकार दर्ज करने वाला "ऑपरेशन बरगा" कहाँ चलाया गया?|West Bengal~पश्चिम बंगाल;Bihar~बिहार;Kerala~केरल;Punjab~पंजाब|A
 M|I|The 29 subjects given to panchayats are listed in the|पंचायतों को दिए गए 29 विषय किस अनुसूची में दिए गए हैं?|Eleventh Schedule~ग्यारहवीं अनुसूची;Twelfth Schedule~बारहवीं अनुसूची;Seventh Schedule~सातवीं अनुसूची;Tenth Schedule~दसवीं अनुसूची|A
 M|I|National Panchayati Raj Day is observed on|राष्ट्रीय पंचायती राज दिवस कब मनाया जाता है?|24 April~24 अप्रैल;2 October~2 अक्टूबर;26 November~26 नवंबर;15 August~15 अगस्त|A

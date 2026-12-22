@@ -40,7 +40,7 @@ M||The Tarababad described by Ibn Battuta at Daulatabad was a market for|इब�
 M||Mahmud Wali Balkhi, who travelled widely in India in the 1620s, came from|1620 के दशक में भारत में घूमने वाला महमूद वली बलख़ी कहाँ से आया था?|Balkh~बल्ख़;Herat~हेरात;Samarqand~समरक़ंद;Baghdad~बग़दाद|A
 M|I|Who wrote the Tarikh-i-Firuz Shahi, an important history of the Delhi Sultanate?|दिल्ली सल्तनत के महत्त्वपूर्ण इतिहास 'तारीख़-ए-फ़िरोज़शाही' के लेखक कौन हैं?|Ziauddin Barani~ज़ियाउद्दीन बरनी;Al-Biruni~अल-बिरूनी;Badauni~बदायूँनी;Abdul Hamid Lahori~अब्दुल हमीद लाहौरी|A
 #C|6
-M|P19|To which silsila did Shaikh Nizamuddin Auliya belong?|शेख़ निज़ामुद्दीन औलिया किस सिलसिले से संबंधित थे?|Chishti~चिश्ती;Suhrawardi~सुहरावर्दी;Qadiri~क़ादिरी;Naqshbandi~नक़्शबंदी|A
+M|I|The dargah of the Chishti saint Shaikh Fariduddin Ganj-i-Shakar (Baba Farid) is at|चिश्ती संत शेख़ फ़रीदुद्दीन गंज-ए-शकर (बाबा फ़रीद) की दरगाह कहाँ है?|Pakpattan~पाकपट्टन;Ajmer~अजमेर;Delhi~दिल्ली;Fatehpur Sikri~फ़तेहपुर सीकरी|A
 M|I|Chaitanya Mahaprabhu was a devotee of|चैतन्य महाप्रभु किसके भक्त थे?|Krishna~कृष्ण;Rama~राम;Shiva~शिव;Durga~दुर्गा|A
 M|I|Who wrote the Ramcharitmanas?|रामचरितमानस की रचना किसने की?|Tulsidas~तुलसीदास;Surdas~सूरदास;Kabir~कबीर;Raidas~रैदास|A
 M|I|Who wrote the Hindavi poem Padmavat?|हिंदवी प्रेमाख्यान 'पद्मावत' के रचयिता कौन हैं?|Malik Muhammad Jayasi~मलिक मुहम्मद जायसी;Amir Khusrau~अमीर ख़ुसरो;Mulla Daud~मुल्ला दाऊद;Abdur Rahim Khan-i-Khanan~अब्दुर्रहीम ख़ान-ए-ख़ानाँ|A
@@ -81,7 +81,7 @@ M||The Battle of Buxar was fought in|बक्सर का युद्ध क�
 M||The Cotton Supply Association was founded in Manchester in 1857 in order to|1857 में मैनचेस्टर में कॉटन सप्लाई एसोसिएशन क्यों बनाई गई?|Encourage cotton growing outside America~अमेरिका के बाहर कपास उत्पादन बढ़ाने के लिए;Stop cotton imports~कपास का आयात रोकने के लिए;Help Indian weavers~भारतीय बुनकरों की सहायता के लिए;Collect land revenue~भू-राजस्व वसूलने के लिए|A
 #C|11
 M|P23|By which other name was Rani Lakshmibai known?|रानी लक्ष्मीबाई का दूसरा नाम क्या था?|Manu~मनु;Manikarnika~मणिकर्णिका;Chhabili~छबीली;All of these~ये सभी|D
-M|I|Who was the husband of Rani Lakshmibai?|रानी लक्ष्मीबाई के पति कौन थे?|Gangadhar Rao~गंगाधर राव;Baji Rao II~बाजीराव द्वितीय;Damodar Rao~दामोदर राव;Madhav Rao~माधव राव|A
+M|I|"Majha Pravas", a Marathi eyewitness account of the revolt of 1857, was written by|1857 के विद्रोह का मराठी में आँखों देखा वर्णन "माझा प्रवास" किसने लिखा?|Vishnubhatt Godse~विष्णुभट्ट गोडसे;V. D. Savarkar~वी. डी. सावरकर;Nana Sahib~नाना साहब;Bal Gangadhar Tilak~बाल गंगाधर तिलक|A
 M|I|Which date is said to have been fixed in advance for the start of the revolt of 1857?|1857 के विद्रोह के लिए पहले से कौन-सी तिथि निश्चित बताई जाती है?|31 May 1857~31 मई 1857;10 May 1857~10 मई 1857;29 March 1857~29 मार्च 1857;4 July 1857~4 जुलाई 1857|A
 M||The items chapatti and lotus are linked in popular stories with|चपाती और कमल के फूल लोकप्रिय कथाओं में किससे जुड़े हैं?|Secret messages of 1857~1857 के गुप्त संदेश;The Santhal revolt~संथाल विद्रोह;The Dandi March~दांडी मार्च;The Bengal partition~बंगाल विभाजन|A
 M||In the Summary Settlement of 1856, the British removed which group from their land in Awadh?|1856 के एकमुश्त बंदोबस्त में अंग्रेज़ों ने अवध में किन्हें ज़मीन से बेदख़ल किया?|Taluqdars~ताल्लुक़दार;Ryots~रैयत;Sepoys~सिपाही;Moneylenders~साहूकार|A

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-subj="__ID__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>__TITLE_EN__ question bank</title>
+<meta name="claude:search" content="A Bihar Board (BSEB) Class 12 __TITLE_EN__ question bank in Hindi and English, with __NM__ MCQs and __NS__ subjective questions arranged by chapter, each with its answer. Readers practise MCQs by tapping options, reveal model answers, take a timed quiz with a score, and read a full answer key. Bright, friendly study-app design with a colourful gradient banner for each subject, rounded cards, green and red answer feedback, and dark and light themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f6fb,#0e1120);--card:light-dark(#ffffff,#171b2e);--ink:light-dark(#1b1f33,#eef0fa);
+--mute:light-dark(#646b85,#9aa1bd);--line:light-dark(#e4e7f2,#272c45);--soft:light-dark(#eef0f8,#20253b);
+--shadow:light-dark(0 1px 2px rgba(27,31,51,.06),0 0 0 transparent);
+--good:#16a34a;--goodbg:light-dark(#e8f8ee,#11301f);--bad:#e5484d;--badbg:light-dark(#fdecec,#3a1719);
+--a1:#7c3aed;--a2:#2563eb;--atxt:light-dark(#5b21b6,#c4b5fd);--asoft:light-dark(#f1ecfe,#251d43)}
+:root[data-subj=history]{--a1:#f97316;--a2:#e11d48;--atxt:light-dark(#c2410c,#fdba74);--asoft:light-dark(#fff1e6,#3a2213)}
+:root[data-subj=geography]{--a1:#10b981;--a2:#0284c7;--atxt:light-dark(#047857,#6ee7b7);--asoft:light-dark(#e6f8f1,#11332a)}
+:root[data-subj=polsci]{--a1:#6366f1;--a2:#2563eb;--atxt:light-dark(#4338ca,#a5b4fc);--asoft:light-dark(#eef0ff,#1e2148)}
+:root[data-subj=sociology]{--a1:#d946ef;--a2:#7c3aed;--atxt:light-dark(#a21caf,#f0abfc);--asoft:light-dark(#fbeaff,#341a3f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,Hind,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+.hi,[lang=hi]{font-family:Hind,"Noto Sans Devanagari",Nunito,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--a1) 60%,transparent);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.dm{font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;letter-spacing:0}
+/* hero */
+header{padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:14px;font-weight:600}
+.top b{color:var(--ink)}
+.rec{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;font:800 13px "Baloo 2",sans-serif;margin-right:8px;vertical-align:middle}
+.rec::before{content:"12"}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:stretch;margin-top:14px}
+.banner{position:relative;overflow:hidden;border-radius:28px;padding:24px 22px 22px;color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 12px 30px -14px color-mix(in srgb,var(--a2) 70%,transparent)}
+.banner::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.12)}
+.banner::before{content:"";position:absolute;right:40px;bottom:-80px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.08)}
+.banner>*{position:relative;z-index:1}
+h1{font-size:clamp(38px,8vw,56px);line-height:1.05;margin:0}
+.h1hi{font-size:clamp(20px,4vw,26px);font-weight:600;margin:4px 0 0;opacity:.95}
+.lead{margin:12px 0 0;max-width:48ch;font-size:15px;opacity:.92}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.stats div{display:flex;align-items:baseline;gap:6px;background:rgba(255,255,255,.18);border-radius:14px;padding:6px 12px}
+.stats .dm{font-size:22px;line-height:1.2}
+.stats span:last-child{font-size:13px;font-weight:600;opacity:.95}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.panel h3{margin:0;font-size:16px;font-weight:800;display:flex;justify-content:space-between;gap:8px}
+.panel h3 span{color:var(--atxt);font-weight:700}
+.meter{height:10px;border-radius:9px;background:var(--soft);overflow:hidden;margin-top:10px;display:flex}
+.meter i{display:block;height:100%}
+.grid{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin-top:12px}
+.grid i{aspect-ratio:1;border-radius:3px;background:var(--soft)}
+.grid i.r{background:var(--good)}.grid i.w{background:var(--bad)}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--mute);margin-top:auto;padding-top:12px;flex-wrap:wrap;align-items:center}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+/* bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0 8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:9px 16px;min-height:44px;font-weight:700;font-size:15px;color:var(--mute)}
+.tab[aria-selected=true]{background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;border-color:transparent;box-shadow:0 6px 16px -8px var(--a2)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:10px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);padding:3px;gap:2px}
+.seg button{border:0;background:none;padding:6px 12px;min-height:38px;font-size:14px;font-weight:700;border-radius:11px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--asoft);color:var(--atxt)}
+select,input[type=search]{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:9px 14px;min-height:44px;font-size:16px}
+select{max-width:100%;flex:1 1 200px}
+input[type=search]{flex:1 1 160px}
+.chk{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:8px 13px;min-height:44px}
+.chk input{accent-color:var(--a1);width:18px;height:18px}
+/* list */
+main{padding-top:14px;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+.chhead{display:flex;align-items:center;gap:12px;margin:28px 0 10px}
+.chhead .dm{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:15px;font-size:20px;color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2))}
+.chhead h2{font-size:19px;margin:0;line-height:1.3;font-weight:800}
+.chhead h2 small{display:block;font-size:15px;font-weight:500;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 16px 14px;margin:10px 0;box-shadow:var(--shadow)}
+.meta{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);flex-wrap:wrap;font-weight:600}
+.meta .dm{font-size:14px;color:var(--atxt);background:var(--asoft);border-radius:9px;padding:1px 9px}
+.pill{border-radius:99px;padding:2px 10px;font-size:12.5px;font-weight:700;background:var(--soft);color:var(--mute)}
+.pill.p{background:light-dark(#ffe9e9,#3d1a1f);color:light-dark(#c81e3a,#ffa4b3)}
+.pill.k{background:light-dark(#fff3d6,#3a2c0c);color:light-dark(#a15c00,#fcd34d)}
+.pill.m{background:light-dark(#e7f0ff,#16264a);color:light-dark(#1d4ed8,#93c5fd)}
+.pill.g{background:var(--goodbg);color:var(--good)}
+.pill.w{background:var(--badbg);color:var(--bad)}
+.q{margin:8px 0 2px;font-weight:800;font-size:16.5px;line-height:1.5}
+.q .hi{display:block;font-weight:600;opacity:.85;margin-top:3px}
+.both .q .hi{font-size:16px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.o{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:16px;padding:10px 12px;min-height:48px;line-height:1.4;font-size:15px;font-weight:600;transition:border-color .15s,background .15s,transform .1s}
+@media(hover:hover){button.o:hover{border-color:var(--a1);background:var(--asoft)}}
+button.o:active{transform:scale(.98)}
+.o b{flex:none;width:26px;height:26px;border-radius:9px;background:var(--soft);display:grid;place-items:center;font-size:13px;font-weight:800;color:var(--mute)}
+.o .hi{display:block;color:var(--mute);font-size:14.5px;font-weight:500}
+.o.right{border-color:var(--good);background:var(--goodbg)}
+.o.right b{background:var(--good);color:#fff}
+.o.wrong{border-color:var(--bad);background:var(--badbg)}
+.o.wrong b{background:var(--bad);color:#fff}
+.ans{margin-top:10px;font-size:14.5px;padding:9px 12px;border-radius:14px;background:var(--goodbg);display:none;font-weight:600}
+.show .ans,.done .ans{display:block}
+.ans strong{color:var(--good)}
+.sbtn{margin-top:10px;border:0;background:var(--asoft);color:var(--atxt);border-radius:12px;padding:8px 14px;min-height:42px;font-size:14px;font-weight:800}
+.model{display:none;margin-top:10px;background:var(--soft);border-radius:16px;padding:12px 14px;border-left:4px solid var(--a1)}
+.model p{margin:0 0 8px;white-space:pre-line}.model p:last-child{margin-bottom:0}
+.open .model,.show .model{display:block}
+.en-only .hi{display:none!important}.hi-only .en{display:none!important}
+.hi-only .q .hi{opacity:1;font-weight:700;margin:0}.hi-only .o .hi{color:inherit;font-size:15px;font-weight:600}
+.pager{display:flex;justify-content:center;align-items:center;gap:10px;margin:22px 0;font-weight:700}
+.pager button{border:1px solid var(--line);background:var(--card);border-radius:14px;min-width:46px;min-height:46px;padding:0 16px;font-size:20px;font-weight:800}
+.pager button:disabled{opacity:.35}
+.empty{text-align:center;color:var(--mute);padding:40px 0}
+/* quiz */
+.qz{max-width:680px;margin:0 auto}
+.qset{display:grid;gap:14px}
+.qset label{display:grid;gap:6px;font-weight:700}
+.qset .row{display:flex;gap:8px;flex-wrap:wrap}
+.big{border:0;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;border-radius:16px;padding:12px 26px;min-height:50px;font-weight:800;font-size:16px;box-shadow:0 8px 20px -10px var(--a2)}
+.ghost{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:12px 22px;min-height:50px;font-weight:700}
+.qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.qtop .dm{font-size:24px;color:var(--atxt)}
+.prog{height:10px;background:var(--soft);border-radius:9px;overflow:hidden;margin-bottom:6px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2));border-radius:9px;transition:width .25s}
+.score{text-align:center;padding:16px 0 8px}
+.score .dm{font-size:clamp(60px,16vw,100px);line-height:1;background:linear-gradient(135deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.score p{color:var(--mute);margin:6px 0 0;font-weight:600}
+.qnav{display:flex;gap:10px;justify-content:space-between;margin-top:14px;flex-wrap:wrap}
+/* key */
+.keygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
+.keygrid span{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 0;text-align:center;font-size:14px;font-weight:700;color:var(--mute)}
+.keygrid span b{color:var(--atxt);margin-left:5px}
+.klist{padding:0;list-style:none;margin:0}
+.klist li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;margin:8px 0;box-shadow:var(--shadow)}
+.klist .q{margin-top:0}
+.note{font-size:13.5px;color:var(--mute);margin:8px 0 0}
+footer{color:var(--mute);font-size:13.5px;border-top:1px solid var(--line);padding:20px 0 calc(30px + env(safe-area-inset-bottom))}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+@media(max-width:520px){.opts{grid-template-columns:1fr}.banner{padding:20px 18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top"><span><span class="rec"></span><b>Bihar Board</b> · Class 12 · Arts</span><span lang="hi">बिहार विद्यालय परीक्षा समिति</span></div>
+  <div class="hero">
+    <div class="banner">
+      <h1 class="dm" id="ttl">__TITLE_EN__</h1>
+      <p class="h1hi" lang="hi">__TITLE_HI__ · प्रश्न बैंक</p>
+      <p class="lead">Chapter-wise MCQs and subjective questions in English and Hindi, with answers under every question and a full answer key at the end. Red tags mark questions asked in past Bihar Board papers, and yellow tags mark topics that keep coming back. Tick "Most likely only" to revise just those.</p>
+      <div class="stats">
+        <div><span class="dm">__NM__</span><span>MCQs</span></div>
+        <div><span class="dm">__NS__</span><span>Subjective</span></div>
+        <div><span class="dm">__NC__</span><span>Chapters</span></div>
+        <div><span class="dm" id="npyq">0</span><span>Past-paper</span></div>
+      </div>
+    </div>
+    <div class="panel" aria-label="Your MCQ progress">
+      <h3>Your MCQ practice <span id="pct">0 of __NM__</span></h3>
+      <div class="meter" id="meter"></div>
+      <div class="grid" id="dots"></div>
+      <div class="legend"><span><i style="background:var(--good)"></i>Right</span><span><i style="background:var(--bad)"></i>Wrong</span><span><i style="background:var(--soft)"></i>Not tried</span><button class="sbtn" id="reset" style="margin:0 0 0 auto;padding:4px 12px;min-height:32px">Reset</button></div>
+    </div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-v="mcq">MCQ · वस्तुनिष्ठ</button>
+      <button class="tab" role="tab" data-v="subjective">Subjective · विषयनिष्ठ</button>
+      <button class="tab" role="tab" data-v="quiz">Quiz</button>
+      <button class="tab" role="tab" data-v="key">Answer key · उत्तरमाला</button>
+    </div>
+    <div class="tools" id="tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button data-l="both" aria-pressed="true">EN + हिं</button><button data-l="en">EN</button><button data-l="hi">हिं</button>
+      </div>
+      <select id="ch" aria-label="Chapter"></select>
+      <input type="search" id="find" placeholder="Search / खोजें" aria-label="Search questions">
+      <label class="chk"><input type="checkbox" id="pyq"> Most likely only</label>
+      <label class="chk"><input type="checkbox" id="showall"> Show answers</label>
+    </div>
+  </div>
+</div>
+
+<main class="wrap both" id="main">
+  <section id="v-list"></section>
+  <section id="v-quiz" class="qz" hidden></section>
+</main>
+
+<footer class="wrap">
+  <p>Tags: <span class="pill p">BSEB 2025</span> means the question was asked in that year's Bihar Board paper; the answer shown is checked against the textbook. <span class="pill k">High chance</span> marks a fact or topic that is asked again and again in Bihar Board papers and model papers, so it is a strong bet, but no one can promise which questions will come. <span class="pill">Likely</span> questions are written from the NCERT and Bihar Board syllabus.</p>
+  <p lang="hi">लाल टैग वाले प्रश्न बिहार बोर्ड की पिछली परीक्षाओं में पूछे गए हैं। पीले टैग (High chance) वाले विषय बार-बार पूछे जाते हैं। बाकी प्रश्न पाठ्यक्रम पर आधारित संभावित प्रश्न हैं।</p>
+  <p>Exam pattern (Class 12 arts, recent years): 100 MCQs, attempt any 50 · 30 short answers (2 marks), attempt 15 · 8 long answers (5 marks), attempt 4. Check the latest BSEB notice before the exam.</p>
+</footer>
+
+<script>
+{
+const D=__DATA__;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L='ABCD';
+const KEY='qb-'+D.s.id;
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+st.done=st.done||{};st.lang=st.lang||'both';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+D.m.forEach((m,i)=>m.n=i+1);D.sq.forEach((q,i)=>q.n=i+1);
+const tagTxt=t=>t==='I'?'High chance':t?('BSEB 20'+t.slice(1)):'';
+const tagPill=t=>t==='I'?'<span class="pill k">High chance</span>':t?`<span class="pill p">${tagTxt(t)}</span>`:'<span class="pill">Likely</span>';
+const bi=(a,cls='')=>`<span class="en ${cls}">${esc(a[0])}</span>${a[1]&&a[1]!==a[0]?`<span class="hi" lang="hi">${esc(a[1])}</span>`:''}`;
+$('#npyq').textContent=D.m.filter(m=>m.t&&m.t!=='I').length+D.sq.filter(q=>q.t&&q.t!=='I').length;
+$('#ch').innerHTML='<option value="-1">All chapters · सभी अध्याय</option>'+D.ch.map((c,i)=>`<option value="${i}">${i+1}. ${esc(c.en)}</option>`).join('');
+
+let view='mcq',page=0;const PER=20;
+const main=$('#main'),list=$('#v-list'),quiz=$('#v-quiz');
+
+function setLang(l){st.lang=l;save();main.classList.remove('both','en-only','hi-only');main.classList.add(l==='both'?'both':l+'-only');
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))}
+
+function dots(){
+  const g=$('#dots');let r=0,n=0;
+  g.innerHTML=D.m.map((m,i)=>{const d=st.done[i];if(d!==undefined){n++;if(d===m.a)r++}return `<i class="${d===undefined?'':d===m.a?'r':'w'}"></i>`}).join('');
+  $('#pct').textContent=`${n} of ${D.m.length}`+(n?` · ${Math.round(r*100/n)}% right`:'');
+  {const T=D.m.length;$('#meter').innerHTML=`<i style="width:${r*100/T}%;background:var(--good)"></i><i style="width:${(n-r)*100/T}%;background:var(--bad)"></i>`}
+}
+
+function filt(arr){
+  const c=+$('#ch').value,f=$('#find').value.trim().toLowerCase(),p=$('#pyq').checked;
+  return arr.filter(x=>(c<0||x.c===c)&&(!p||x.t)&&(!f||(x.q.join(' ')+' '+(x.o?x.o.flat().join(' '):'')+' '+(x.a&&x.a.join?x.a.join(' '):'')).toLowerCase().includes(f)));
+}
+
+function mcqCard(m){
+  const d=st.done[m.n-1];const done=d!==undefined;
+  return `<div class="card${done?' done':''}" data-i="${m.n-1}">
+  <div class="meta"><span class="dm">${m.n}</span>${tagPill(m.t)}<span>Ch ${m.c+1}</span></div>
+  <div class="q">${bi(m.q)}</div>
+  <div class="opts">${m.o.map((o,j)=>`<button class="o${done&&j===m.a?' right':''}${done&&j===d&&d!==m.a?' wrong':''}" data-j="${j}"><b>${L[j]}</b><span>${bi(o)}</span></button>`).join('')}</div>
+  <div class="ans">Answer · उत्तर: <strong>(${L[m.a]})</strong> ${bi(m.o[m.a])}</div></div>`;
+}
+function subjCard(q){
+  return `<div class="card" data-s="${q.n-1}">
+  <div class="meta"><span class="dm">${q.n}</span>${tagPill(q.t)}<span class="pill m">${q.k==='L'?'Long · 5 marks':'Short · 2 marks'}</span><span>Ch ${q.c+1}</span></div>
+  <div class="q">${bi(q.q)}</div>
+  <button class="sbtn">Show answer · उत्तर देखें</button>
+  <div class="model"><p class="en">${esc(q.a[0])}</p><p class="hi" lang="hi">${esc(q.a[1])}</p></div></div>`;
+}
+function chHead(c){return `<div class="chhead"><span class="dm">${String(c+1).padStart(2,'0')}</span><h2>${esc(D.ch[c].en)}<small lang="hi">${esc(D.ch[c].hi)}</small></h2></div>`}
+
+function renderList(){
+  const isM=view==='mcq';const arr=filt(isM?D.m:D.sq);
+  const pages=Math.max(1,Math.ceil(arr.length/PER));if(page>=pages)page=pages-1;
+  const part=arr.slice(page*PER,page*PER+PER);let last=-1,h='';
+  part.forEach(x=>{if(x.c!==last){h+=chHead(x.c);last=x.c}h+=isM?mcqCard(x):subjCard(x)});
+  if(!arr.length)h='<p class="empty">No questions match. कोई प्रश्न नहीं मिला।</p>';
+  h+=pages>1?`<div class="pager"><button id="prev" ${page?'':'disabled'} aria-label="Previous page">‹</button><span>Page ${page+1} of ${pages}</span><button id="next" ${page<pages-1?'':'disabled'} aria-label="Next page">›</button></div>`:'';
+  list.innerHTML=h;list.classList.toggle('show',$('#showall').checked);
+}
+
+function renderKey(){
+  const c=+$('#ch').value;let h='<h2 style="margin:10px 0 4px">MCQ answer key · वस्तुनिष्ठ उत्तरमाला</h2><p class="note">Question number and correct option.</p>';
+  D.ch.forEach((ch,i)=>{if(c>=0&&i!==c)return;const ms=D.m.filter(m=>m.c===i);if(!ms.length)return;
+    h+=chHead(i)+'<div class="keygrid">'+ms.map(m=>`<span>${m.n}<b>${L[m.a]}</b></span>`).join('')+'</div>'});
+  h+='<h2 style="margin:36px 0 4px">Subjective answers · विषयनिष्ठ उत्तर</h2>';
+  D.ch.forEach((ch,i)=>{if(c>=0&&i!==c)return;const qs=D.sq.filter(q=>q.c===i);if(!qs.length)return;
+    h+=chHead(i)+'<ol class="klist">'+qs.map(q=>`<li><div class="meta"><span class="dm">${q.n}</span>${tagPill(q.t)}<span class="pill m">${q.k==='L'?'5 marks':'2 marks'}</span></div><div class="q">${bi(q.q)}</div><div class="model" style="display:block"><p class="en">${esc(q.a[0])}</p><p class="hi" lang="hi">${esc(q.a[1])}</p></div></li>`).join('')+'</ol>'});
+  list.innerHTML=h;
+}
+
+/* quiz */
+let Q=null;
+function quizSetup(){
+  quiz.innerHTML=`<div class="card qset"><h2 style="margin:0">Timed quiz · क्विज़</h2>
+  <label>Chapter<select id="qch"><option value="-1">All chapters</option>${D.ch.map((c,i)=>`<option value="${i}">${i+1}. ${esc(c.en)}</option>`).join('')}</select></label>
+  <div><div style="font-weight:500;margin-bottom:6px">Questions</div><div class="row seg" id="qn">${[10,25,50,100].map((n,i)=>`<button data-n="${n}" aria-pressed="${i===1}">${n}</button>`).join('')}</div></div>
+  <label class="chk" style="width:max-content"><input type="checkbox" id="qp"> Most likely only</label>
+  <p class="note">Like the board exam: 1 mark each, no negative marking. Wrongly answered questions show red on your practice grid.</p>
+  <div><button class="big" id="qgo">Start quiz</button></div></div>`;
+}
+function quizStart(pool){
+  if(!pool){const c=+$('#qch').value,p=$('#qp').checked,n=+quiz.querySelector('#qn [aria-pressed=true]').dataset.n;
+    pool=D.m.filter(m=>(c<0||m.c===c)&&(!p||m.t));for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}pool=pool.slice(0,n)}
+  if(!pool.length){quiz.insertAdjacentHTML('beforeend','<p class="empty">No questions for this choice.</p>');return}
+  Q={pool,i:0,pick:{},t0:Date.now()};quizQ();
+}
+function quizQ(){
+  const m=Q.pool[Q.i],p=Q.pick[Q.i];
+  quiz.innerHTML=`<div class="qtop"><span class="dm">${Q.i+1}/${Q.pool.length}</span><span class="dm" id="clock">0:00</span></div>
+  <div class="prog"><i style="width:${(Q.i)*100/Q.pool.length}%"></i></div>
+  <div class="card${p!==undefined?' done':''}" id="qcard"><div class="meta">${tagPill(m.t)}<span>Ch ${m.c+1} · Q ${m.n}</span></div><div class="q">${bi(m.q)}</div>
+  <div class="opts">${m.o.map((o,j)=>`<button class="o${p!==undefined&&j===m.a?' right':''}${p!==undefined&&j===p&&p!==m.a?' wrong':''}" data-qj="${j}"><b>${L[j]}</b><span>${bi(o)}</span></button>`).join('')}</div>
+  <div class="ans">Answer · उत्तर: <strong>(${L[m.a]})</strong> ${bi(m.o[m.a])}</div></div>
+  <div class="qnav"><button class="ghost" id="qquit">End quiz</button><button class="big" id="qnext">${Q.i===Q.pool.length-1?'See score':'Next ›'}</button></div>`;
+  tick();
+}
+let timer=null;
+function tick(){clearInterval(timer);const f=()=>{const el=$('#clock');if(!el||!Q){clearInterval(timer);return}const s=Math.floor((Date.now()-Q.t0)/1000);el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};f();timer=setInterval(f,1000)}
+function quizEnd(){
+  clearInterval(timer);const n=Q.pool.length,r=Q.pool.filter((m,i)=>Q.pick[i]===m.a).length,s=Math.floor((Date.now()-Q.t0)/1000);
+  const wrong=Q.pool.filter((m,i)=>Q.pick[i]!==m.a);
+  quiz.innerHTML=`<div class="card score"><div class="dm">${r}/${n}</div><p>${Math.round(r*100/n)}% · ${Math.floor(s/60)} min ${s%60} s · ${n-r} to review</p>
+  <div class="qnav" style="justify-content:center"><button class="ghost" id="qnew">New quiz</button>${wrong.length?'<button class="big" id="qretry">Retry the ones I missed</button>':''}</div></div>
+  <h3 style="margin:20px 0 6px">Review · समीक्षा</h3>${Q.pool.map((m,i)=>{const p=Q.pick[i];return `<div class="card done"><div class="meta"><span class="dm">${i+1}</span>${p===m.a?'<span class="pill g">Right</span>':'<span class="pill w">'+(p===undefined?'Skipped':'Wrong')+'</span>'}<span>Ch ${m.c+1}</span></div><div class="q">${bi(m.q)}</div><div class="opts">${m.o.map((o,j)=>`<div class="o${j===m.a?' right':''}${j===p&&p!==m.a?' wrong':''}"><b>${L[j]}</b><span>${bi(o)}</span></div>`).join('')}</div></div>`}).join('')}`;
+  Q.wrong=wrong;
+}
+
+function render(){
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view));
+  const isQ=view==='quiz';list.hidden=isQ;quiz.hidden=!isQ;
+  $('#find').disabled=$('#pyq').disabled=$('#showall').disabled=(view==='key'||isQ);$('#ch').disabled=isQ;
+  if(isQ){if(!Q)quizSetup()}else if(view==='key')renderKey();else renderList();
+}
+function go(v,scroll){view=v;page=0;if(location.hash!=='#'+v)history.replaceState(null,'','#'+v);render();if(scroll)$('.bar').scrollIntoView({block:'start'})}
+
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.classList.contains('tab'))return go(t.dataset.v,false);
+  if(t.dataset.l)return setLang(t.dataset.l);
+  if(t.id==='prev'||t.id==='next'){page+=t.id==='next'?1:-1;renderList();$('.bar').scrollIntoView({block:'start'});return}
+  if(t.id==='reset'){st.done={};save();dots();if(view==='mcq')renderList();return}
+  if(t.classList.contains('o')&&t.dataset.j!==undefined){
+    const card=t.closest('.card'),i=+card.dataset.i,m=D.m[i];if(st.done[i]!==undefined)return;
+    st.done[i]=+t.dataset.j;save();card.outerHTML=mcqCard(m);dots();return}
+  if(t.closest('[data-s]')&&t.classList.contains('sbtn')){const c=t.closest('.card');c.classList.toggle('open');t.textContent=c.classList.contains('open')?'Hide answer · उत्तर छिपाएँ':'Show answer · उत्तर देखें';return}
+  if(t.closest('#qn')){t.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
+  if(t.id==='qgo')return quizStart();
+  if(t.dataset.qj!==undefined){if(Q.pick[Q.i]!==undefined)return;const j=+t.dataset.qj,m=Q.pool[Q.i];Q.pick[Q.i]=j;st.done[m.n-1]=j;save();dots();
+    const card=$('#qcard');card.classList.add('done');card.querySelectorAll('.o').forEach((b,k)=>{if(k===m.a)b.classList.add('right');else if(k===j)b.classList.add('wrong')});return}
+  if(t.id==='qnext'){if(Q.i<Q.pool.length-1){Q.i++;quizQ()}else quizEnd();return}
+  if(t.id==='qquit')return quizEnd();
+  if(t.id==='qnew'){Q=null;quizSetup();return}
+  if(t.id==='qretry'){const w=Q.wrong.slice();quizStart(w);return}
+});
+['ch','pyq'].forEach(id=>$('#'+id).addEventListener('change',()=>{page=0;render()}));
+$('#showall').addEventListener('change',()=>list.classList.toggle('show',$('#showall').checked));
+let ft;$('#find').addEventListener('input',()=>{clearTimeout(ft);ft=setTimeout(()=>{page=0;render()},200)});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['mcq','subjective','quiz','key'].includes(v)&&v!==view)go(v,false)});
+addEventListener('claude:export',e=>{
+  const rows=D.m.map(m=>({No:'MCQ '+m.n,Chapter:D.ch[m.c].en,Tag:tagTxt(m.t)||'Likely',Question:m.q.join(' / '),Options:m.o.map((o,j)=>L[j]+') '+o.join(' / ')).join('  '),Answer:L[m.a]+') '+m.o[m.a][0]}))
+   .concat(D.sq.map(q=>({No:'Subjective '+q.n,Chapter:D.ch[q.c].en,Tag:tagTxt(q.t)||'Likely',Question:q.q.join(' / '),Options:q.k==='L'?'5 marks':'2 marks',Answer:q.a.join(' / ')})));
+  e.detail.setRows('#v-list',rows)});
+
+setLang(st.lang);dots();
+const h0=location.hash.slice(1);view=['mcq','subjective','quiz','key'].includes(h0)?h0:'mcq';render();
+}
+</script>
+</body>
+</html>

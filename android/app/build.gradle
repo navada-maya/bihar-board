@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+
+// Signing details live outside this folder (never in git or the source zip).
+def keyProps = new Properties()
+def keyFile = new File(System.getenv('A12_SIGNING') ?: '/mnt/project-files/mcq/signing/keystore.properties')
+if (keyFile.exists()) keyFile.withInputStream { keyProps.load(it) }
+
+android {
+    namespace 'com.arts12prep.app'
+    compileSdk 35
+    defaultConfig {
+        // Keep this id the same forever: progress survives updates only if it never changes.
+        applicationId 'com.arts12prep.app'
+        minSdk 24
+        targetSdk 35
+        versionCode 2
+        versionName '0.2'
+    }
+    signingConfigs {
+        release {
+            if (keyProps['storeFile']) {
+                storeFile file(keyProps['storeFile'])
+                storePassword keyProps['storePassword']
+                keyAlias keyProps['keyAlias']
+                keyPassword keyProps['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
